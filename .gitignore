@@ -1,0 +1,11 @@
+# Row-level data is not published until provenance and licensing are confirmed.
+data/raw/*
+data/processed/*
+!data/README.md
+
+# Local Python and notebook artifacts
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.streamlit/secrets.toml
